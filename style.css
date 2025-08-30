@@ -1,0 +1,96 @@
+body {
+    font-size: 15px;
+    background-color: skyblue;
+    margin:10px;
+    
+} 
+h1{
+ border: 4px solid black;
+  color: rgb(2,48,71);
+  background-color:rgb(222,219,210);
+  }
+
+canvas{
+  background-image: url("/images/vote.jpg");
+  background-size: 100% 100%;   
+  border:5px solid darkred;
+  border-color:5px solid black;
+  width:70%; 
+  height:100%;
+} 
+marquee{
+color: darkblue;
+background-color:lavender;
+
+  
+}
+a{
+  text-decoration: none;
+  color: black;
+  
+}
+.container,.container2{
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 10px;
+  background-color: #f2f2f2;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+button{
+  border: 5px solid blue;
+padding: 70px;
+margin: 10px 10px;
+  width:40%;
+  height: 40%;
+  font-size:150%; 
+  
+  box-shadow:5px;
+  
+  background-color: peru;
+  border-radius: 60%;
+  box-shadow:4px 8px 0 rgba(250,0,0,0.24),0 8px 20px 0 rgba(250,0,0,0.19);
+
+}
+
+h2 {
+  text-align: center;
+}
+
+.form-group {
+  margin:20px;
+  margin-left: 10px
+}
+
+label {
+  display: block;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"]{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+table,td,tr{
+  border:1px solid black;
+  width: 100;
+  height: 100;
+}
